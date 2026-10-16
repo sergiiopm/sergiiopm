@@ -15,8 +15,6 @@
     <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
     <img alt="My GitHub contributions over the last year" src="assets/contributions.svg">
   </picture>
-  <br>
-  <sub>My last 12 months on GitHub. Most of it happens in private repos.</sub>
 </p>
 
 ## About me
