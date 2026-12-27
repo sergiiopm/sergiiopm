@@ -1,146 +1,55 @@
-<h1 align="center">Hi, I'm Sergio 👋</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/desk-dark.png">
+  <img src="assets/desk.png" alt="A Windows desktop with a bar at the top and a dock at the bottom, like the ones of a Mac. A document is open in Doclight. It says Hi, I'm Sergio. I build software for a living, and I never really stopped building things for fun. Most of my side projects start with something that bugs me and end with a little app that fixes it. A magnifying lens shows its last line, Everything on this screen is mine, except Windows.">
+</picture>
 
-<p align="center">
-  I build software for a living, and I never really stopped building things for fun.<br>
-  Most of my side projects start with something that bugs me<br>
-  and end with a little app that fixes it.
-</p>
+The bar and the dock are [macwin](#macwin). The document is open in Doclight, one of the apps of [Lightsuite](#lightsuite). The lens is [Loupe](#loupe).
 
-<p align="center">
-  English · <a href="#en-español">Leer en español</a>
-</p>
+<sub>English · <a href="#en-español">Español</a></sub>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
-    <img alt="My GitHub contributions over the last year" src="assets/contributions.svg">
-  </picture>
-</p>
+## Lightsuite
 
-## About me
+**Office files without the wait.** Word, Excel, PowerPoint and PDF files in small, fast apps for Windows. Free, open source and without accounts. Your files never leave your PC.
 
-- 💼 Full-stack developer by trade. Laravel is home, usually with Inertia, React, TypeScript and Tailwind.
-- 🧩 I care more about problems than about tools. If something is slow, manual or annoying, I can't leave it alone.
-- ✨ I sweat the small stuff: fast load times, sensible defaults and apps that stay out of your way.
+<img src="assets/marks/doclight.svg" width="16" height="16" align="absmiddle" alt="">&nbsp; Doclight · Word documents<br>
+<img src="assets/marks/sheetlight.svg" width="16" height="16" align="absmiddle" alt="">&nbsp; Sheetlight · Excel workbooks<br>
+<img src="assets/marks/slidelight.svg" width="16" height="16" align="absmiddle" alt="">&nbsp; Slidelight · PowerPoint presentations<br>
+<img src="assets/marks/prooflight.svg" width="16" height="16" align="absmiddle" alt="">&nbsp; Prooflight · PDF files
 
-## Side projects
+**[Download the beta](https://github.com/sergiiopm/lightsuite/releases/latest/download/Lightsuite-Beta-Setup.exe)** · [Code](https://github.com/sergiiopm/lightsuite)
 
-Free, open source, and built in my spare time because I wanted them to exist.
+## macwin
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://github.com/sergiiopm/doclight">
-        <img src="https://raw.githubusercontent.com/sergiiopm/doclight/main/src-tauri/icons/128x128.png" width="56" alt="Doclight icon">
-      </a>
-      <h3><a href="https://github.com/sergiiopm/doclight">Doclight</a></h3>
-      <i>For when you just want to open a document, not launch Word.</i>
-      <br><br>
-      A lightweight document editor for Windows. Opens and saves <code>.docx</code>, <code>.md</code> and <code>.txt</code>. No accounts, no cloud, no ribbon.
-      <br><br>
-      <sub>Tauri · Rust · React · TypeScript</sub>
-      <br><br>
-      <a href="https://github.com/sergiiopm/doclight/releases/latest"><img src="https://img.shields.io/badge/download-latest_release-2ea44f" alt="Download Doclight"></a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/sergiiopm/sheetlight">
-        <img src="https://raw.githubusercontent.com/sergiiopm/sheetlight/main/src-tauri/icons/128x128.png" width="56" alt="Sheetlight icon">
-      </a>
-      <h3><a href="https://github.com/sergiiopm/sheetlight">Sheetlight</a></h3>
-      <i>Same idea, for spreadsheets: open the Excel file and get on with your day.</i>
-      <br><br>
-      A fast spreadsheet app for Windows with a smooth canvas grid and a real formula engine. Opens and saves <code>.xlsx</code> and <code>.csv</code>.
-      <br><br>
-      <sub>Tauri · Rust · React · TypeScript · IronCalc</sub>
-      <br><br>
-      <a href="https://github.com/sergiiopm/sheetlight/releases/latest"><img src="https://img.shields.io/badge/download-latest_release-2ea44f" alt="Download Sheetlight"></a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/sergiiopm/loupe">
-        <img src="https://raw.githubusercontent.com/sergiiopm/loupe/main/assets/loupe.png" width="56" alt="Loupe icon">
-      </a>
-      <h3><a href="https://github.com/sergiiopm/loupe">Loupe</a></h3>
-      <i>I missed the Mac's zoom on Windows, so I made it.</i>
-      <br><br>
-      Hold <kbd>Ctrl</kbd> + <kbd>Alt</kbd> and scroll: a floating lens magnifies whatever is under your pointer.
-      <br><br>
-      <sub>C# · Win32 · Magnification API</sub>
-      <br><br>
-      <a href="https://github.com/sergiiopm/loupe/releases/latest"><img src="https://img.shields.io/badge/download-latest_release-2ea44f" alt="Download Loupe"></a>
-    </td>
-  </tr>
-</table>
+**The Mac's bar and dock, on Windows 11.** The bar shows the app you are in, the weather, the network and how busy the PC is. The dock grows under the pointer and shows the windows of each app. Rust straight on Win32, with about 40 MB of memory and next to no CPU. If it ever crashes, the Windows taskbar comes back by itself.
 
-## Recently shipped
+Not public yet.
 
-<!-- RECENT-COMMITS:START -->
-- **Loupe** · [Make the recordable lens smooth and keep the pointer responsive](https://github.com/sergiiopm/loupe/commit/921340611ea270f1de80d25643e184e40254b6ed) <sub>Oct 16</sub>
-- **Loupe** · [Add an option to show the lens in recordings](https://github.com/sergiiopm/loupe/commit/928fc2b4eb487e66bdf2ffd75752d60595de8738) <sub>Oct 16</sub>
-- **Sheetlight** · [Draw active tab underline as a straight line](https://github.com/sergiiopm/sheetlight/commit/398e526bad677f274a75bd58840cc25f90f085e8) <sub>Oct 15</sub>
-- **Sheetlight** · [App shell with ribbon, tabs, dialogs, status bar and commands](https://github.com/sergiiopm/sheetlight/commit/94ed3eb6546067a965b95caf40cb0ea188ee784f) <sub>Oct 15</sub>
-- **Doclight** · [Add table editing and document-relative links](https://github.com/sergiiopm/doclight/commit/428dc730bac13c36884e621873d58bed5de5d0e0) <sub>Oct 3</sub>
-- **Doclight** · [Add color-preserving copy modes and DOCX color support](https://github.com/sergiiopm/doclight/commit/a20dd3c6b96af827c415167027ea029631f67caf) <sub>Sep 24</sub>
-<!-- RECENT-COMMITS:END -->
+## Loupe
 
-<sub>Pulled from my public repos every morning.</sub>
+**The Mac's zoom, on Windows.** Hold <kbd>Ctrl</kbd> + <kbd>Alt</kbd>, scroll, and a lens magnifies whatever is under the pointer. A single file of 250 KB, with nothing to install.
 
-## Tech I use
+**[Download](https://github.com/sergiiopm/loupe/releases/latest)** · [Code](https://github.com/sergiiopm/loupe)
 
-**Every day**
+## By day
 
-<a href="#"><img src="https://skillicons.dev/icons?i=laravel,php,react,ts,tailwind,vite" alt="Laravel, PHP, React, TypeScript, Tailwind, Vite"></a>
+Full-stack developer. Laravel is home, usually with Inertia, React, TypeScript and Tailwind. I also like automations, AI tools and MCP servers, and I can't leave alone anything that is slow, manual or annoying.
 
-<sub>Laravel ecosystem: Inertia · Livewire · Pest · Cashier · Fortify · Sanctum · Socialite · Reverb</sub>
-
-**Also at home with**
-
-<a href="#"><img src="https://skillicons.dev/icons?i=nextjs,prisma,nodejs,js,py,fastapi,rust,tauri,cs,go,git,vercel" alt="Next.js, Prisma, Node.js, JavaScript, Python, FastAPI, Rust, Tauri, C#, Go, Git, Vercel"></a>
-
-<sub>Plus Playwright for automation, Stripe for payments, and the OpenAI and MCP SDKs for AI tooling.</sub>
-
-## Things I like to tinker with
-
-- Turning boring, repetitive tasks into automations
-- AI tools and MCP servers
-- SEO tooling
-- Small desktop apps that open instantly and stay out of your way
-
-<br>
-
-<p align="center">
-  Feel free to say hi 👇<br><br>
-  <a href="https://www.linkedin.com/in/sergio-polo-matas-37a0601b4/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
-
----
+Say hi on [LinkedIn](https://www.linkedin.com/in/sergio-polo-matas-37a0601b4/).
 
 ## En español
 
 <details>
-<summary><b>Leer en español</b></summary>
+<summary>Leer en español</summary>
 <br>
 
-Me dedico a construir software y nunca he dejado de construir cosas por diversión. Casi todos mis proyectos personales empiezan con algo que me molesta y acaban con una pequeña app que lo arregla.
+Hola, soy Sergio. Me dedico a construir software y nunca he dejado de construir cosas por diversión. Casi todos mis proyectos personales empiezan con algo que me molesta y acaban con una pequeña app que lo arregla. Todo lo que se ve en esa pantalla es mío, menos Windows.
 
-### Sobre mí
+**[Lightsuite](https://github.com/sergiiopm/lightsuite).** Archivos de Word, Excel, PowerPoint y PDF en apps pequeñas y rápidas para Windows. Gratis, de código abierto y sin cuentas. Tus archivos no salen de tu PC. [Descargar la beta](https://github.com/sergiiopm/lightsuite/releases/latest/download/Lightsuite-Beta-Setup.exe)
 
-- 💼 Desarrollador full-stack de profesión. Laravel es mi casa, normalmente con Inertia, React, TypeScript y Tailwind.
-- 🧩 Me importan más los problemas que las herramientas. Si algo es lento, manual o molesto, no puedo dejarlo estar.
-- ✨ Me fijo mucho en los detalles: que cargue rápido, que todo tenga sentido y que la app no estorbe.
+**macwin.** La barra y el dock del Mac, en Windows 11. La barra enseña la app en la que estás, el tiempo, la red y lo ocupado que está el PC. El dock crece bajo el ratón y enseña las ventanas de cada app. Hecho en Rust directamente sobre Win32, con unos 40 MB de memoria y casi nada de CPU. Todavía no es público.
 
-### Proyectos personales
+**[Loupe](https://github.com/sergiiopm/loupe).** El zoom del Mac, en Windows. Mantén <kbd>Ctrl</kbd> + <kbd>Alt</kbd>, gira la rueda y una lupa amplía lo que hay bajo el ratón. Un solo archivo de 250 KB, sin instalar nada. [Descargar](https://github.com/sergiiopm/loupe/releases/latest)
 
-Gratis, de código abierto y hechos en mi tiempo libre porque quería que existieran.
-
-- [**Doclight**](https://github.com/sergiiopm/doclight): para cuando solo quieres abrir un documento, no arrancar Word. Editor ligero para Windows que abre y guarda `.docx`, `.md` y `.txt`. Sin cuentas, sin nube, sin cinta de opciones.
-- [**Sheetlight**](https://github.com/sergiiopm/sheetlight): la misma idea para hojas de cálculo: abres el Excel y sigues con tu día. Cuadrícula fluida y un motor de fórmulas real.
-- [**Loupe**](https://github.com/sergiiopm/loupe): echaba de menos el zoom del Mac en Windows, así que lo hice. Mantén <kbd>Ctrl</kbd> + <kbd>Alt</kbd>, gira la rueda y una lupa flotante amplía lo que hay bajo el ratón.
-
-### Con lo que me gusta trastear
-
-- Convertir tareas aburridas y repetitivas en automatizaciones
-- Herramientas con IA y servidores MCP
-- Herramientas de SEO
-- Pequeñas apps de escritorio que abren al instante y no estorban
+**De día.** Desarrollador full-stack. Laravel es mi casa, normalmente con Inertia, React, TypeScript y Tailwind. También me gustan las automatizaciones, las herramientas con IA y los servidores MCP, y no puedo dejar estar nada que sea lento, manual o molesto. Salúdame en [LinkedIn](https://www.linkedin.com/in/sergio-polo-matas-37a0601b4/).
 
 </details>
