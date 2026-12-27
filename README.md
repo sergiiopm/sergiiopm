@@ -22,7 +22,7 @@ The bar and the dock are [macwin](#macwin). The document is open in Doclight, on
 
 **The Mac's bar and dock, on Windows 11.** The bar shows the app you are in, the weather, the network and how busy the PC is. The dock grows under the pointer and shows the windows of each app. Rust straight on Win32, with about 40 MB of memory and next to no CPU. If it ever crashes, the Windows taskbar comes back by itself.
 
-[Code](https://github.com/sergiiopm/macwin)
+**[Download](https://github.com/sergiiopm/macwin/releases/latest)** · [Code](https://github.com/sergiiopm/macwin)
 
 ## Loupe
 
@@ -46,7 +46,7 @@ Hola, soy Sergio. Me dedico a construir software y nunca he dejado de construir 
 
 **[Lightsuite](https://github.com/sergiiopm/lightsuite).** Archivos de Word, Excel, PowerPoint y PDF en apps pequeñas y rápidas para Windows. Gratis, de código abierto y sin cuentas. Tus archivos no salen de tu PC. [Descargar la beta](https://github.com/sergiiopm/lightsuite/releases/latest/download/Lightsuite-Beta-Setup.exe)
 
-**[macwin](https://github.com/sergiiopm/macwin).** La barra y el dock del Mac, en Windows 11. La barra enseña la app en la que estás, el tiempo, la red y lo ocupado que está el PC. El dock crece bajo el ratón y enseña las ventanas de cada app. Hecho en Rust directamente sobre Win32, con unos 40 MB de memoria y casi nada de CPU.
+**[macwin](https://github.com/sergiiopm/macwin).** La barra y el dock del Mac, en Windows 11. La barra enseña la app en la que estás, el tiempo, la red y lo ocupado que está el PC. El dock crece bajo el ratón y enseña las ventanas de cada app. Hecho en Rust directamente sobre Win32, con unos 40 MB de memoria y casi nada de CPU. Un solo archivo de 1 MB, sin instalar nada. [Descargar](https://github.com/sergiiopm/macwin/releases/latest)
 
 **[Loupe](https://github.com/sergiiopm/loupe).** El zoom del Mac, en Windows. Mantén <kbd>Ctrl</kbd> + <kbd>Alt</kbd>, gira la rueda y una lupa amplía lo que hay bajo el ratón. Un solo archivo de 250 KB, sin instalar nada. [Descargar](https://github.com/sergiiopm/loupe/releases/latest)
 
